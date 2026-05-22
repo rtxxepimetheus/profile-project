@@ -10,3 +10,6 @@ years_to_graduation = 4 - 1.5
 
 print("Skills:", skills)
 print("Years to graduation:", years_to_graduation)
+
+favorite_food = "Fried Chicken"
+print("Favorite food:", favorite_food)
